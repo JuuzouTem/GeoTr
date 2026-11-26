@@ -1,0 +1,6 @@
+{
+  "name": "GeoLab TR",
+  "description": "Türkiye MEB 2018 Ortaöğretim Geometri (9-12. Sınıflar) müfredatıyla %100 uyumlu, deterministik geometri motorlu interaktif öğrenme platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
